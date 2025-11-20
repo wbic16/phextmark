@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Phext-Enabled Bookmarking",
+    "version": "1.0",
+    "description": "Organize your tabs using 9D logic.",
+    "icons": {
+        "16": "icons/Phext.ico",
+        "48": "icons/Phext.ico",
+        "128": "icons/Phext.ico"
+    },
+    "action": {
+        "default_popup": "phextmark.html",
+        "default_icon": "icons/Phext.ico"
+    },
+    "permissions": [
+        "bookmarks",
+        "storage"
+    ],
+    "host_permissions": []
+}
