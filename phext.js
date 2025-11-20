@@ -3,7 +3,6 @@
  * Phext - (c) 2024-2025 Phext, Inc.
  * License: MIT
  * Converted from index.ts to browser-compatible ES Module format.
- * This file is bundled and imported by popup.js.
  */
 
 class OffsetsAndCoordinate {
